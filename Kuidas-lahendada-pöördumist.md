@@ -27,7 +27,7 @@ Kui EI → küsi lisainfot pöördujalt
   * Taotlus → lisa admin 1
 **Sina vastutad, et ticket saaks lahendatud!**
 
-**JAH, saad ise lahendada:**
+##JAH, saad ise lahendada:
 * läheb aega vähem, kui 10 min → tee kohe ära
 * läheb aega rohkem, kui 10 minutit, lisa järjekorda ja määra prioriteet: 
   * pöördujal töö seisab → HIGH prioriteet
